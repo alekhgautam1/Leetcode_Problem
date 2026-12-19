@@ -56,6 +56,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1807-evaluate-the-bracket-pairs-of-a-string](https://github.com/alekhgautam1/Leetcode_Problem/tree/master/1807-evaluate-the-bracket-pairs-of-a-string) |
 | [1882-process-tasks-using-servers](https://github.com/alekhgautam1/Leetcode_Problem/tree/master/1882-process-tasks-using-servers) |
 | [1929-concatenation-of-array](https://github.com/alekhgautam1/Leetcode_Problem/tree/master/1929-concatenation-of-array) |
+| [1961-check-if-string-is-a-prefix-of-array](https://github.com/alekhgautam1/Leetcode_Problem/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [1992-find-all-groups-of-farmland](https://github.com/alekhgautam1/Leetcode_Problem/tree/master/1992-find-all-groups-of-farmland) |
 | [2029-stone-game-ix](https://github.com/alekhgautam1/Leetcode_Problem/tree/master/2029-stone-game-ix) |
 | [2088-count-fertile-pyramids-in-a-land](https://github.com/alekhgautam1/Leetcode_Problem/tree/master/2088-count-fertile-pyramids-in-a-land) |
@@ -119,6 +120,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0349-intersection-of-two-arrays](https://github.com/alekhgautam1/Leetcode_Problem/tree/master/0349-intersection-of-two-arrays) |
 | [0350-intersection-of-two-arrays-ii](https://github.com/alekhgautam1/Leetcode_Problem/tree/master/0350-intersection-of-two-arrays-ii) |
 | [0942-di-string-match](https://github.com/alekhgautam1/Leetcode_Problem/tree/master/0942-di-string-match) |
+| [1961-check-if-string-is-a-prefix-of-array](https://github.com/alekhgautam1/Leetcode_Problem/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [2472-maximum-number-of-non-overlapping-palindrome-substrings](https://github.com/alekhgautam1/Leetcode_Problem/tree/master/2472-maximum-number-of-non-overlapping-palindrome-substrings) |
 | [2911-minimum-changes-to-make-k-semi-palindromes](https://github.com/alekhgautam1/Leetcode_Problem/tree/master/2911-minimum-changes-to-make-k-semi-palindromes) |
 | [3983-subsequence-after-one-replacement](https://github.com/alekhgautam1/Leetcode_Problem/tree/master/3983-subsequence-after-one-replacement) |
@@ -253,6 +255,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1614-maximum-nesting-depth-of-the-parentheses](https://github.com/alekhgautam1/Leetcode_Problem/tree/master/1614-maximum-nesting-depth-of-the-parentheses) |
 | [1807-evaluate-the-bracket-pairs-of-a-string](https://github.com/alekhgautam1/Leetcode_Problem/tree/master/1807-evaluate-the-bracket-pairs-of-a-string) |
 | [1844-replace-all-digits-with-characters](https://github.com/alekhgautam1/Leetcode_Problem/tree/master/1844-replace-all-digits-with-characters) |
+| [1961-check-if-string-is-a-prefix-of-array](https://github.com/alekhgautam1/Leetcode_Problem/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/alekhgautam1/Leetcode_Problem/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 | [2124-check-if-all-as-appears-before-all-bs](https://github.com/alekhgautam1/Leetcode_Problem/tree/master/2124-check-if-all-as-appears-before-all-bs) |
 | [2243-calculate-digit-sum-of-a-string](https://github.com/alekhgautam1/Leetcode_Problem/tree/master/2243-calculate-digit-sum-of-a-string) |
