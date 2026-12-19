@@ -193,6 +193,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0012-integer-to-roman](https://github.com/alekhgautam1/Leetcode_Problem/tree/master/0012-integer-to-roman) |
 | [0013-roman-to-integer](https://github.com/alekhgautam1/Leetcode_Problem/tree/master/0013-roman-to-integer) |
+| [0043-multiply-strings](https://github.com/alekhgautam1/Leetcode_Problem/tree/master/0043-multiply-strings) |
 | [0048-rotate-image](https://github.com/alekhgautam1/Leetcode_Problem/tree/master/0048-rotate-image) |
 | [0050-powx-n](https://github.com/alekhgautam1/Leetcode_Problem/tree/master/0050-powx-n) |
 | [0066-plus-one](https://github.com/alekhgautam1/Leetcode_Problem/tree/master/0066-plus-one) |
@@ -235,6 +236,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0017-letter-combinations-of-a-phone-number](https://github.com/alekhgautam1/Leetcode_Problem/tree/master/0017-letter-combinations-of-a-phone-number) |
 | [0020-valid-parentheses](https://github.com/alekhgautam1/Leetcode_Problem/tree/master/0020-valid-parentheses) |
 | [0032-longest-valid-parentheses](https://github.com/alekhgautam1/Leetcode_Problem/tree/master/0032-longest-valid-parentheses) |
+| [0043-multiply-strings](https://github.com/alekhgautam1/Leetcode_Problem/tree/master/0043-multiply-strings) |
 | [0049-group-anagrams](https://github.com/alekhgautam1/Leetcode_Problem/tree/master/0049-group-anagrams) |
 | [0067-add-binary](https://github.com/alekhgautam1/Leetcode_Problem/tree/master/0067-add-binary) |
 | [0205-isomorphic-strings](https://github.com/alekhgautam1/Leetcode_Problem/tree/master/0205-isomorphic-strings) |
@@ -390,6 +392,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Simulation
 |  |
 | ------- |
+| [0043-multiply-strings](https://github.com/alekhgautam1/Leetcode_Problem/tree/master/0043-multiply-strings) |
 | [0067-add-binary](https://github.com/alekhgautam1/Leetcode_Problem/tree/master/0067-add-binary) |
 | [1606-find-servers-that-handled-most-number-of-requests](https://github.com/alekhgautam1/Leetcode_Problem/tree/master/1606-find-servers-that-handled-most-number-of-requests) |
 | [1929-concatenation-of-array](https://github.com/alekhgautam1/Leetcode_Problem/tree/master/1929-concatenation-of-array) |
