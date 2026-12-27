@@ -230,6 +230,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3871-count-commas-in-range-ii](https://github.com/alekhgautam1/Leetcode_Problem/tree/master/3871-count-commas-in-range-ii) |
 | [3875-construct-uniform-parity-array-i](https://github.com/alekhgautam1/Leetcode_Problem/tree/master/3875-construct-uniform-parity-array-i) |
 | [3886-sum-of-sortable-integers](https://github.com/alekhgautam1/Leetcode_Problem/tree/master/3886-sum-of-sortable-integers) |
+| [3894-traffic-signal-color](https://github.com/alekhgautam1/Leetcode_Problem/tree/master/3894-traffic-signal-color) |
 ## String
 |  |
 | ------- |
@@ -277,6 +278,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3498-reverse-degree-of-a-string](https://github.com/alekhgautam1/Leetcode_Problem/tree/master/3498-reverse-degree-of-a-string) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/alekhgautam1/Leetcode_Problem/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 | [3863-minimum-operations-to-sort-a-string](https://github.com/alekhgautam1/Leetcode_Problem/tree/master/3863-minimum-operations-to-sort-a-string) |
+| [3894-traffic-signal-color](https://github.com/alekhgautam1/Leetcode_Problem/tree/master/3894-traffic-signal-color) |
 | [3970-shortest-path-with-at-most-k-consecutive-identical-characters](https://github.com/alekhgautam1/Leetcode_Problem/tree/master/3970-shortest-path-with-at-most-k-consecutive-identical-characters) |
 | [3983-subsequence-after-one-replacement](https://github.com/alekhgautam1/Leetcode_Problem/tree/master/3983-subsequence-after-one-replacement) |
 ## Bit Manipulation
@@ -410,6 +412,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2295-replace-elements-in-an-array](https://github.com/alekhgautam1/Leetcode_Problem/tree/master/2295-replace-elements-in-an-array) |
 | [3360-stone-removal-game](https://github.com/alekhgautam1/Leetcode_Problem/tree/master/3360-stone-removal-game) |
 | [3498-reverse-degree-of-a-string](https://github.com/alekhgautam1/Leetcode_Problem/tree/master/3498-reverse-degree-of-a-string) |
+| [3894-traffic-signal-color](https://github.com/alekhgautam1/Leetcode_Problem/tree/master/3894-traffic-signal-color) |
 ## Linked List
 |  |
 | ------- |
